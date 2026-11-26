@@ -14586,6 +14586,384 @@
           "label": "ChatGPT 2026"
         }
       ]
+    },
+    {
+      "id": "added-20261126-seamless-1990s-anime-reaction-gif",
+      "title": "Seamless 1990s Anime Reaction GIF",
+      "subtitle": "GIF de réaction anime des années 90",
+      "categoryId": "animation-bd",
+      "prompt": "Create a perfectly seamless looping animated GIF based on the subjects in the uploaded reference images, in an authentic 1990s anime aesthetic: expressive eyes, simplified facial shapes, flat cel shading, and soft colors. Before generating anything, ask the user, “How would you like to react?”, and offer a short selection of emoji reactions. Begin with each fully stylized subject already visibly reacting, rather than in a neutral pose. Gradually amplify the chosen emotion into an outrageously exaggerated peak, allowing expression-specific facial distortion and playful anime effects. Then ease the reaction back to the exact starting pose without ever becoming neutral. Make both the build-up and return smooth so the loop has no visible jump. Preserve recognizable identities, consistent linework, consistent framing, and character placement across every frame. No photorealism.",
+      "images": [
+        {
+          "src": "images/993.gif",
+          "alt": "Image 993",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-natural-drone-perspective",
+      "title": "Natural Drone Perspective",
+      "subtitle": "Vue naturelle prise par drone",
+      "categoryId": "cinema-photographie",
+      "prompt": "Transform the uploaded picture into a believable aerial photograph taken from a drone. Reconstruct the scene from a high-angle bird's-eye perspective with realistic perspective, terrain and building geometry, natural daylight, and scale-consistent shadows. Preserve the recognizable subjects, scene layout, and major landmarks as much as the new camera angle permits. The result must look like a genuine drone photograph, without surveillance graphics, targeting reticles, or unnecessary text.",
+      "images": [
+        {
+          "src": "images/994.png",
+          "alt": "Image 994",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-personalized-collector-tin",
+      "title": "Personalized Collector Tin",
+      "subtitle": "Boîte métallique de collection personnalisée",
+      "categoryId": "packaging-produits-fictifs",
+      "prompt": "Create a photorealistic open rectangular metal collector's tin with both halves visible, each neatly filled with miniature objects, keepsakes, symbols, and accessories that genuinely represent me. Base every personal detail only on information you actually know about me from our conversation; do not invent hobbies, relationships, or biographical facts. Paint the tin in my favorite color, but if that color is not known, ask me before choosing it. Make the objects feel carefully curated and unmistakably personal, with premium embossed metal, realistic hinges, velvet-lined compartments, and soft studio product photography.",
+      "images": [
+        {
+          "src": "images/995.png",
+          "alt": "Image 995",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-authentic-1985-flash-portrait",
+      "title": "Authentic 1985 Flash Portrait",
+      "subtitle": "Portrait authentique de 1985",
+      "categoryId": "nostalgie-retro-archives",
+      "prompt": "Using the uploaded photo, show what I might have looked like in 1985 while preserving my identity, facial structure, skin tone, apparent age, and all recognizable features. Reimagine only the hairstyle, clothing, accessories, and setting with unmistakable mid-1980s fashion: bold silhouettes, layered garments, expressive accessories, period-correct colors, and textures. Make the result look like a real candid photograph taken in 1985 with analog film grain, slightly faded colors, direct camera flash, and gentle softness. Add a small authentic red-orange 1980s camera date stamp in one lower corner. No recognizable posters, modern objects, logos, or other text.",
+      "images": [
+        {
+          "src": "images/996.png",
+          "alt": "Image 996",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-caricature-of-my-life-and-interests",
+      "title": "Caricature of My Life and Interests",
+      "subtitle": "Caricature de ma vie et de mes passions",
+      "categoryId": "animation-bd",
+      "prompt": "Create a whimsical, exaggerated cartoon caricature of me, informed by the personal details and interests you genuinely know from our conversation. Keep my face identifiable while enlarging distinctive features for comic effect. Integrate a few recognizable hobby-related props or visual references around me, but do not invent personal facts. Use confident thick outlines, loose hand-drawn cartoon rendering, oversized expressions, lively composition, and very little text. If there is insufficient personal information, use the uploaded portrait as the main reference instead.",
+      "images": [
+        {
+          "src": "images/997.png",
+          "alt": "Image 997",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-three-overlapping-analog-photo-booth-strips",
+      "title": "Three Overlapping Analog Photo Booth Strips",
+      "subtitle": "Trois bandes de photomaton argentique",
+      "categoryId": "nostalgie-retro-archives",
+      "prompt": "Using the uploaded portrait as an identity reference, create a photographic collage of three vertical black-and-white photo booth strips, each containing four distinct photos. Arrange the strips side by side, slightly staggered, tilted, and partially overlapping within a 9:16 composition. Preserve each subject's recognizable face, outfit, and hairstyle, while varying poses and expressions in playful, goofy ways. In a few frames, let people move partially out of frame, swap positions, or lean close to the lens. Use harsh direct flash, extreme contrast, crushed blacks, blown highlights, very few midtones, heavy silver-halide film grain, occasional overexposure, thick black borders, and subtle print wear. It must look like physical analog photo booth prints, not a modern digital collage.",
+      "images": [
+        {
+          "src": "images/998.png",
+          "alt": "Image 998",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-early-2000s-digicam-snapshot",
+      "title": "Early 2000s Digicam Snapshot",
+      "subtitle": "Photo prise au numérique au début des années 2000",
+      "categoryId": "nostalgie-retro-archives",
+      "prompt": "Preserve the subject's recognizable features and the overall reference setting while restaging the picture as an imperfect candid snapshot taken with an early-2000s consumer digital camera. Add era-appropriate sunglasses, fashion accessories, dated clothing, exaggerated early-2000s hairstyles, and believable period details in the environment. Use built-in direct flash, uneven exposure, lightly blown skin highlights, hard shadows, darker indoor backgrounds, and flatter outdoor contrast. Add slight blur, low-resolution digital noise in the shadows, subtle JPEG compression, and spontaneously awkward framing. Show only the photograph, with no date, timestamp, or captions.",
+      "images": [
+        {
+          "src": "images/999.png",
+          "alt": "Image 999",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-sun-faded-1972-family-slide",
+      "title": "Sun-Faded 1972 Family Slide",
+      "subtitle": "Diapositive familiale délavée de 1972",
+      "categoryId": "nostalgie-retro-archives",
+      "prompt": "Retain the subject's distinctive facial features and overall setting, but restage the image as a candid family color slide photographed between 1970 and 1975. Use period-correct sunglasses, accessories, dated clothing, early-1970s hairstyles, and appropriate environmental details. Give the image faded warm reds, slightly crushed blacks, fine analog grain, soft vignetting, and the gentle yellowed, sun-faded character of an old family slide. Include subtle color shifts within the shadows and an authentic projected-film softness. No contemporary items or modern digital effects.",
+      "images": [
+        {
+          "src": "images/1000.png",
+          "alt": "Image 1000",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-impressionist-canvas-painting",
+      "title": "Impressionist Canvas Painting",
+      "subtitle": "Peinture impressionniste sur toile",
+      "categoryId": "art-illustration",
+      "prompt": "Transform the uploaded photograph into an authentic Impressionist painting on canvas. Preserve the main subjects and the emotional impression of the original composition, but reinterpret forms through short, visible, broken brushstrokes, luminous atmospheric color, spontaneous painterly edges, shifting daylight, and subtle optical color mixing. Avoid photographic sharpness and digital airbrushing. Make the image feel like a real hand-painted work viewed at gallery distance, with delicate canvas texture.",
+      "images": [
+        {
+          "src": "images/1001.png",
+          "alt": "Image 1001",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-weightless-underwater-close-up",
+      "title": "Weightless Underwater Close-Up",
+      "subtitle": "Portrait sous l’eau en apesanteur",
+      "categoryId": "cinema-photographie",
+      "prompt": "Create a photorealistic extreme close-up underwater portrait of the person from the uploaded photo, just after they have jumped into a clear, shallow swimming pool. Preserve facial identity and believable anatomy. Surround the subject with suspended tiny air bubbles, gentle surface ripples, dancing caustic light reflections, and soft refracted sunlight. Capture a quiet, dreamy, weightless feeling with natural skin tones and subtle motion, with no distress, struggle, urgency, or danger.",
+      "images": [
+        {
+          "src": "images/1002.png",
+          "alt": "Image 1002",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-glossy-floating-designer-toy-heads",
+      "title": "Glossy Floating Designer Toy Heads",
+      "subtitle": "Têtes flottantes de jouets design brillants",
+      "categoryId": "3d-objets-jouets",
+      "prompt": "Using only the uploaded image as the identity reference, create a premium glossy 3D designer-toy portrait with exactly one floating head per original person, no duplicates. Frame each entire head neatly, including the neck down to just below the jaw. Sculpt simplified, ultra-smooth rounded vinyl facial forms with strong controlled highlights, expressive eyes, stylized glossy sculpted hair, and playful integrated accessories. Give each head oversized retro wraparound sunglasses in vivid coordinating frame-and-lens colors. Use powerful professional studio lighting and a bright blue-sky background with soft clouds. Make the result feel like high-end collectible vinyl art rather than a real human portrait.",
+      "images": [
+        {
+          "src": "images/1003.png",
+          "alt": "Image 1003",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-minimal-flat-acrylic-painting",
+      "title": "Minimal Flat Acrylic Painting",
+      "subtitle": "Peinture acrylique en aplats minimalistes",
+      "categoryId": "art-illustration",
+      "prompt": "Transform each uploaded image into a vivid, hand-painted flat-color acrylic artwork. Reduce every subject and object to a small number of simple solid-color shapes while preserving the recognizable overall composition. Use no shading, cast shadows, gradients, or modeled volume. Add subtle real painted texture, imperfect hand-cut contours, irregular brush edges, and very sparse details. Keep the design bold, graphic, and unmistakably handmade.",
+      "images": [
+        {
+          "src": "images/1004.png",
+          "alt": "Image 1004",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-16-bit-arcade-fighting-game-stage",
+      "title": "16-Bit Arcade Fighting Game Stage",
+      "subtitle": "Combat d’arcade 16 bits en pixel art",
+      "categoryId": "jeu-video-retro-consoles-et-arcade",
+      "prompt": "Transform the subject and environment of the uploaded image into an authentic 16-bit arcade fighting-game screenshot. Preserve the subject's identity while redesigning their outfit into clear, bold pixel-art silhouettes appropriate for a classic fighting-game character. Show the character full-body in a lively exaggerated fighting stance, labeled “PLAYER 1”. Rebuild the original surroundings as a detailed side-view arena with layered parallax pixel backgrounds, spectacular pixel-based lighting, era-accurate health bars and round indicators, and a readable arcade HUD. Use crisp hand-placed pixels and limited-color shading, never smooth modern vector-style pixel art.",
+      "images": [
+        {
+          "src": "images/1005.png",
+          "alt": "Image 1005",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-white-pen-diary-doodles",
+      "title": "White Pen Diary Doodles",
+      "subtitle": "Annotations dessinées façon journal intime",
+      "categoryId": "art-illustration",
+      "prompt": "Add a subtle hand-drawn overlay directly on top of the uploaded photograph without replacing the original image. Use thin, rough, slightly irregular white-pen lines, with occasional single-stroke contours tracing objects. Add a few dotted paths or arrows to guide the eye and brief handwritten inner-monologue notes that feel positive, gentle, and emotionally personal. Use tiny steam curls, sparks, hearts, or emoji-like faces sparingly. Leave ample negative space, keep the lettering short and readable, and make the result feel casually annotated rather than heavily designed.",
+      "images": [
+        {
+          "src": "images/1006.png",
+          "alt": "Image 1006",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-makeup-analysis-editorial-guide",
+      "title": "Makeup Analysis Editorial Guide",
+      "subtitle": "Guide visuel d’analyse du maquillage",
+      "categoryId": "mode-beaute-luxe",
+      "prompt": "Create a polished 9:16 editorial infographic titled “Makeup Analysis Guide” using the uploaded face portrait. Preserve the person's actual facial features, likeness, and natural skin texture without excessive retouching. Visually highlight suggested makeup placement and technique areas using small clean callouts, subtle color accents, annotated facial zones, and close-up detail crops. Keep the professional look of a modern beauty magazine with minimal readable text, no long paragraphs, and clear hierarchy. Treat the suggestions as styling ideas rather than definitive assessments.",
+      "images": [
+        {
+          "src": "images/1007.png",
+          "alt": "Image 1007",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-painfully-bad-mouse-drawing",
+      "title": "Painfully Bad Mouse Drawing",
+      "subtitle": "Dessin raté à la souris dans un vieux logiciel",
+      "categoryId": "art-illustration",
+      "prompt": "Redraw the attached image as an intentionally terrible, awkward, embarrassingly bad mouse drawing made in an old basic computer paint program. Use a plain white background, jagged pixel-by-pixel edges, shaky freehand lines, blunt solid colors, clumsy proportions, accidental-looking fills, and hilariously misguided attempts to represent recognizable features. It should only vaguely resemble the reference and feel confused, inept, and endearingly ridiculous. Avoid polished illustration, smooth lines, or deliberate artistic sophistication.",
+      "images": [
+        {
+          "src": "images/1008.png",
+          "alt": "Image 1008",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-magical-mini-me-invasion",
+      "title": "Magical Mini-Me Invasion",
+      "subtitle": "Invasion magique de mini-moi",
+      "categoryId": "miniatures-dioramas-mondes-reduits",
+      "prompt": "Keep the original uploaded photograph intact while bringing tiny animated-looking 3D versions of the subject to life throughout the everyday environment. Make multiple miniature copies of the person, recognizable by their face, hairstyle, clothing, and personality, climbing on shoulders, sitting on bags, waving, playing, and imitating poses. Give each miniature a distinct playful action while maintaining consistent scale, convincing depth, realistic contact shadows, and natural integration into the unaltered photograph. Use a soft magical atmosphere suitable for a heartwarming social-media story without covering the main subject.",
+      "images": [
+        {
+          "src": "images/1009.png",
+          "alt": "Image 1009",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-educational-subject-cross-section",
+      "title": "Educational Subject Cross-Section",
+      "subtitle": "Schéma pédagogique en coupe du sujet",
+      "categoryId": "fiches-techniques-manuels",
+      "prompt": "Transform the main subject of the uploaded image into a clean, educational cutaway diagram on a pure white background. Preserve the subject's distinctive exterior characteristics, then reveal a plausible layered cross-section or internal structure appropriate to what is depicted. Add clear, concise labels, fine leader lines, a simple visual hierarchy, and small scientifically styled explanatory callouts. Make it look like a polished textbook or museum illustration, prioritizing clarity and credible structure over dramatic lighting or artistic flair. Do not invent medically or scientifically precise facts when the reference is insufficient.",
+      "images": [
+        {
+          "src": "images/1010.png",
+          "alt": "Image 1010",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-natural-photo-enhancement",
+      "title": "Natural Photo Enhancement",
+      "subtitle": "Amélioration naturelle de la netteté photo",
+      "categoryId": "base-gabarits-contraintes",
+      "prompt": "Improve the technical quality of the uploaded photograph while keeping its content, original composition, aspect ratio, facial identities, textures, and colors intact. Reduce visible compression noise and unwanted blur, improve sharpness and local detail, balance exposure gently, and preserve natural skin texture. Do not alter facial features, remove or invent objects, reshape bodies, over-smooth surfaces, or apply an artificial stylized filter. The result should look like the same photo captured more clearly.",
+      "images": [
+        {
+          "src": "images/1011.png",
+          "alt": "Image 1011",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-intimate-travel-keepsake-collage",
+      "title": "Intimate Travel Keepsake Collage",
+      "subtitle": "Collage de voyage et carte postale souvenir",
+      "categoryId": "transport-vehicules-voyage",
+      "prompt": "Use the uploaded image to create a carefully arranged personal travel keepsake collage. Place the recognizable original subject in a destination setting as if captured in an instant-film photograph, with clothing, lighting, colors, and photographic character appropriate to the location. Add a separate postcard of a randomly selected, lesser-visited destination, featuring a short inspirational handwritten note in blue ink. Arrange the pieces with a few meaningful travel mementos, subtle paper wear, and warm natural light. Keep the overall composition balanced, intimate, and believable as a collection of real souvenirs.",
+      "images": [
+        {
+          "src": "images/1012.png",
+          "alt": "Image 1012",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-chic-nighttime-direct-flash-portrait",
+      "title": "Chic Nighttime Direct-Flash Portrait",
+      "subtitle": "Portrait nocturne chic au flash direct",
+      "categoryId": "cinema-photographie",
+      "prompt": "Transform the photo into a stylish candid nighttime fashion snapshot shot with direct on-camera flash. Keep the original subjects recognizable and preserve realistic skin colors and textures. Create dramatic hard illumination, deep atmospheric night shadows, slightly overexposed highlights on the subjects, glossy skin reflections, subtle analog grain, and spontaneous expressive movement. Use editorial energy and an intentionally imperfect composition, as if caught by a photographer in a lively nighttime setting. Avoid red-carpet staging or paparazzi logos.",
+      "images": [
+        {
+          "src": "images/1013.png",
+          "alt": "Image 1013",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-single-subject-orthographic-blueprint",
+      "title": "Single-Subject Orthographic Blueprint",
+      "subtitle": "Affiche blueprint orthographique du sujet",
+      "categoryId": "fiches-techniques-manuels",
+      "prompt": "Create a clean single-subject technical drawing poster using only the main subject in the uploaded image. Render it as thin, precise white schematic linework on a deep cobalt-blue blueprint background with a subtle drafting grid. Include a large flat 2D orthographic main view, construction lines, measurement ticks, arrows, and minimal technical labels; optionally add two or three small alternate study views. Preserve the subject's distinctive silhouette and recognizable features while simplifying all elements into technical contours. Use no extra objects, 3D shading, realistic lighting, shadows, or decorative effects.",
+      "images": [
+        {
+          "src": "images/1014.png",
+          "alt": "Image 1014",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-personal-color-draping-comparison",
+      "title": "Personal Color Draping Comparison",
+      "subtitle": "Comparatif visuel de colorimétrie personnelle",
+      "categoryId": "mode-beaute-luxe",
+      "prompt": "Create a clean and professional personal color-draping comparison board based on the uploaded portrait. Show the same recognizable face repeated side by side under consistent neutral lighting, with different clothing and fabric colors placed close to the face to illustrate how each palette changes the overall visual impression. Keep the comparisons fair, without altering skin tone, facial structure, or exposure between panels. Use short labels only, a refined editorial layout, and a clear visual focus on the color options; treat the results as subjective styling comparisons rather than definitive color-science conclusions.",
+      "images": [
+        {
+          "src": "images/1015.png",
+          "alt": "Image 1015",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-heartwarming-retro-manga-mini-story",
+      "title": "Heartwarming Retro Manga Mini-Story",
+      "subtitle": "Mini-BD manga rétro réconfortante",
+      "categoryId": "animation-bd",
+      "prompt": "Create a completely original short black-and-white manga story in two or three horizontal panels, using the uploaded image as the reference for the main character's recognizable identity. Redraw the character consistently in retro hand-inked manga style, with expressive linework, screen-tone shadows, and coherent character anatomy across panels. Build a warm, comforting encounter with a simple three-beat structure: setup, development, and a pleasant unexpected twist. Use short, natural, upbeat dialogue and avoid any technology. Keep each panel visually clear and easy to follow.",
+      "images": [
+        {
+          "src": "images/1016.png",
+          "alt": "Image 1016",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-three-frame-cinematic-sequence",
+      "title": "Three-Frame Cinematic Sequence",
+      "subtitle": "Séquence cinématographique en trois images",
+      "categoryId": "cinema-photographie",
+      "prompt": "Transform the uploaded image into a cinematic triptych made of three full-bleed horizontal frames stacked vertically. Each frame must depict a different chronological moment in the same continuous scene, with a clear emotional or physical progression. Vary camera angle, framing, and subject distance while preserving identities, costumes, location continuity, and story logic. Use cool-leaning natural cinematic color grading, strong contrast, deep blacks, subtle film grain, gentle motion blur, and believable analog imperfections. Make it feel intimate, nostalgic, organic, and grounded, like three unpolished frames from a real film. No borders or captions.",
+      "images": [
+        {
+          "src": "images/1017.png",
+          "alt": "Image 1017",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-unexpected-nature-macro-on-35mm-film",
+      "title": "Unexpected Nature Macro on 35mm Film",
+      "subtitle": "Macrophotographie nature sur pellicule 35 mm",
+      "categoryId": "nature-faune-ecosystemes",
+      "prompt": "Create an ultra-realistic vertical 9:16 nature macro photograph with richly detailed physical textures, a very shallow depth of field, and creamy bokeh in a natural outdoor setting. Give it an imperfect wabi-sabi 35mm film aesthetic: gentle grain, natural color reproduction, a soft contrast curve, and subtle analog character. Before generating the image, ask one follow-up question offering a short numbered list of surprising or unexpected tiny natural subjects to choose from, such as a dewdrop on a spider web, a curled fern shoot, or a translucent seed. Then use the chosen subject for the finished image.",
+      "images": [
+        {
+          "src": "images/1018.png",
+          "alt": "Image 1018",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "added-20261126-luxury-palmistry-reading-infographic",
+      "title": "Luxury Palmistry Reading Infographic",
+      "subtitle": "Infographie de lecture des lignes de la main",
+      "categoryId": "fiches-techniques-manuels",
+      "prompt": "Use the uploaded image of a palm to create a refined, editorial-style infographic illustrating a traditional palmistry reading. Identify the principal visible palm lines, mark them accurately on the provided hand image with delicate leader lines, and show a detailed traditional symbolic interpretation of each line without presenting fortune-telling as scientific fact. Use an off-white background, minimal luxury-magazine typography, thin strokes, softly rounded information cards, elegant spacing, and only concise readable explanations. Keep the palm itself as the visual focal point.",
+      "images": [
+        {
+          "src": "images/1019.png",
+          "alt": "Image 1019",
+          "label": "ChatGPT 2026"
+        }
+      ]
     }
   ]
 }
