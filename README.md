@@ -6,7 +6,7 @@ Le projet fonctionne avec **HTML, CSS et JavaScript natifs**, sans framework ni 
 
 ## Fonctionnalités
 
-- **943 prompts et 40 catégories** dans le catalogue de référence.
+- **1 017 prompts répartis dans 43 catégories** (catalogue du 26 novembre 2026).
 - Recherche de styles et de prompts.
 - Filtrage par catégorie.
 - Tris : derniers ajouts, ordre original, titres A–Z / Z–A, catégories A–Z / Z–A, longueur du prompt et ordre aléatoire.
@@ -14,6 +14,28 @@ Le projet fonctionne avec **HTML, CSS et JavaScript natifs**, sans framework ni 
 - Copie du texte d'un prompt en un clic.
 - Interface responsive, adaptée aux ordinateurs et aux appareils mobiles.
 - Catalogue modifiable sans changer le HTML de chaque fiche.
+
+## Contenu du catalogue
+
+Le catalogue actuel comprend **1 017 prompts dans 43 catégories**. Il couvre notamment :
+
+- Les styles artistiques, les portraits, la photographie, le cinéma et l'animation.
+- Les jeux vidéo : jeux précis, gameplay, interfaces, consoles rétro et créations associées.
+- Les objets 3D, figurines, dioramas, emballages fictifs et projets d'artisanat.
+- L'horreur, la science-fiction, l'architecture, la nature et les documents illustrés.
+
+### Derniers ajouts — 26 novembre 2026
+
+**27 nouveaux prompts** ont été intégrés, après exclusion de **10 propositions déjà couvertes** par le catalogue. Exemples :
+
+- `Seamless 1990s Anime Reaction GIF` — boucle de réaction dans un anime des années 1990.
+- `Authentic 1985 Flash Portrait` — portrait photographique au style de 1985.
+- `16-Bit Arcade Fighting Game Stage` — décor de combat arcade en pixel art.
+- `Magical Mini-Me Invasion` — petits personnages 3D intégrés à une photo.
+- `Three-Frame Cinematic Sequence` — trois moments successifs d'une scène.
+- `Natural Photo Enhancement` — amélioration technique d'une photo existante.
+
+Les nouvelles références d'exemples vont de **`images/993.gif` à `images/1019.png`**. Ces chemins sont inscrits dans le JSON, mais les fichiers visuels doivent être ajoutés séparément au dépôt pour apparaître dans la galerie.
 
 ## Aperçu du projet
 
@@ -30,7 +52,7 @@ Le projet fonctionne avec **HTML, CSS et JavaScript natifs**, sans framework ni 
 └── README.md
 ```
 
-> Le dossier `images/` doit contenir les fichiers que vous souhaitez afficher. Une référence à une image dans le JSON ne crée pas automatiquement son fichier PNG.
+> Le dossier `images/` doit contenir les fichiers que vous souhaitez afficher. Une référence à une image dans le JSON ne crée pas automatiquement son fichier PNG ou GIF.
 
 ## Installation et utilisation
 
@@ -90,8 +112,8 @@ Exemple simplifié :
       "categoryId": "jeu-video-interfaces-menus-et-hud",
       "images": [
         {
-          "src": "images/946.png",
-          "alt": "Image 946",
+          "src": "images/exemple-menu.png",
+          "alt": "Exemple de menu de jeu vidéo",
           "label": "ChatGPT 2026"
         }
       ]
@@ -100,7 +122,7 @@ Exemple simplifié :
 }
 ```
 
-*Cet exemple est fictif et illustre seulement la structure du fichier. `images/946.png` doit exister pour être affichée.*
+*Cet exemple est fictif et illustre seulement la structure du fichier. `images/exemple-menu.png` doit exister pour être affichée.*
 
 ### Propriétés d'une catégorie
 
@@ -125,9 +147,25 @@ Pour chaque entrée de `images` :
 
 | Champ | Rôle |
 | --- | --- |
-| `src` | Chemin relatif du fichier image, par exemple `images/946.png`. |
+| `src` | Chemin relatif du fichier visuel, par exemple `images/1005.png` ou `images/993.gif`. |
 | `alt` | Texte alternatif décrivant l'image. |
 | `label` | Étiquette visible associée à l'exemple, par exemple `ChatGPT 2026`. |
+
+### Images PNG et GIF
+
+Chaque prompt possède un tableau `images`. La galerie affiche les fichiers indiqués par leur chemin `src` ; un GIF animé peut être affiché dans une balise image du navigateur.
+
+Exemple d'une référence GIF (déjà présente dans le catalogue) :
+
+```json
+{
+  "src": "images/993.gif",
+  "alt": "Image 993",
+  "label": "ChatGPT 2026"
+}
+```
+
+**Attention :** un prompt qui demande un GIF ne génère pas lui-même le fichier. Il faut créer l'animation et déposer le `.gif` correspondant dans `images/`. Si l'exemple n'est pas encore prêt, vous pouvez laisser `images` à `[]` pour éviter une vignette manquante.
 
 ## Ajouter un prompt
 
@@ -135,7 +173,7 @@ Pour chaque entrée de `images` :
 2. Ajoutez un nouvel objet à la fin du tableau `prompts`.
 3. Donnez-lui un `id` **unique**, un titre, un sous-titre, le texte du prompt et un `categoryId` valide.
 4. Ajoutez les entrées `images` en respectant la numérotation et la structure du catalogue. Si vous n'avez pas encore d'image, utilisez `"images": []`.
-5. Placez chaque nouveau fichier PNG dans `images/` avec exactement le nom indiqué par `src`.
+5. Placez chaque nouveau fichier PNG ou GIF dans `images/` avec exactement le nom indiqué par `src`.
 6. Vérifiez la syntaxe JSON et actualisez la page.
 
 Exemple d'entrée sans image :
@@ -160,7 +198,7 @@ Pour créer une catégorie, ajoutez un objet à `categories` :
 ```json
 {
   "id": "nouvelle-categorie",
-  "index": 41,
+  "index": 44,
   "name": "Nouvelle catégorie"
 }
 ```
@@ -179,25 +217,35 @@ Vous pouvez contrôler rapidement sa syntaxe avec Python :
 python -m json.tool prompts.json > /dev/null
 ```
 
-Pour vérifier que tous les prompts utilisent une catégorie existante :
+Pour vérifier les références des catégories, les identifiants et les chemins d'images en double :
 
 ```python
 import json
+from pathlib import Path
 
-with open("prompts.json", encoding="utf-8") as fichier:
-    data = json.load(fichier)
+data = json.loads(Path("prompts.json").read_text(encoding="utf-8"))
+assert data["version"] == 2, "Le catalogue doit utiliser le format v2"
 
-assert data["version"] == 2
+categories = data["categories"]
+prompts = data["prompts"]
 
-ids_categories = {categorie["id"] for categorie in data["categories"]}
-ids_prompts = [prompt["id"] for prompt in data["prompts"]]
+category_ids = [category["id"] for category in categories]
+prompt_ids = [prompt["id"] for prompt in prompts]
+image_paths = [
+    image["src"]
+    for prompt in prompts
+    for image in prompt.get("images", [])
+]
 
-assert len(ids_prompts) == len(set(ids_prompts)), "IDs de prompts en double"
+assert len(category_ids) == len(set(category_ids)), "Catégories en double"
+assert len(prompt_ids) == len(set(prompt_ids)), "IDs de prompts en double"
+assert len(image_paths) == len(set(image_paths)), "Chemins d'images en double"
 
-for prompt in data["prompts"]:
-    assert prompt["categoryId"] in ids_categories, prompt["id"]
+for prompt in prompts:
+    assert "category" not in prompt, f"Ancien champ category : {prompt['id']}"
+    assert prompt["categoryId"] in category_ids, f"Catégorie inconnue : {prompt['id']}"
 
-print(f"Validation OK : {len(ids_prompts)} prompts, {len(ids_categories)} catégories")
+print(f"Validation OK : {len(prompts)} prompts, {len(categories)} catégories")
 ```
 
 ## Personnalisation
@@ -213,7 +261,7 @@ print(f"Validation OK : {len(ids_prompts)} prompts, {len(ids_categories)} catég
 
 **Une catégorie ne fonctionne pas :** vérifiez que son `id` est déclaré dans `categories` et que le `categoryId` du prompt correspond exactement à cet identifiant.
 
-**Une image n'apparaît pas :** vérifiez le nom du fichier, sa casse (`PNG` et `png` peuvent être différents sur certains hébergements) et son chemin relatif dans `images/`.
+**Une image ou un GIF n'apparaît pas :** vérifiez que le fichier existe, que son nom et son extension respectent la casse (`PNG` et `png` peuvent être différents selon l'hébergement) et que `src` pointe vers le bon chemin dans `images/`.
 
 **Les changements n'apparaissent pas :** rechargez la page, au besoin avec un rechargement forcé pour éviter les fichiers conservés dans le cache du navigateur.
 
