@@ -14964,6 +14964,426 @@
           "label": "ChatGPT 2026"
         }
       ]
+    },
+    {
+      "id": "zoetrope-animation-loop",
+      "title": "Zoetrope Animation Loop",
+      "subtitle": "Animation en boucle dans un zootrope",
+      "categoryId": "animation-bd",
+      "prompt": "Transform the subject from the reference image into a handcrafted Victorian zoetrope. Show a circular slotted drum containing twelve sequential hand-drawn frames of one simple expressive movement. Keep the subject recognizable and the drawing style consistent across all frames. Photograph the physical device on a wooden table with warm side lighting, visible paper grain and brass fittings. Make the repeated poses form a believable cyclic motion, not twelve unrelated portraits.",
+      "images": [
+        {
+          "src": "images/1020.png",
+          "alt": "Image 1020",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "match-cut-visual-triptych",
+      "title": "Impossible Match-Cut Triptych",
+      "subtitle": "Triptyque de raccords visuels impossibles",
+      "categoryId": "cinema-photographie",
+      "prompt": "Create a cinematic triptych of three radically different environments connected by an identical central silhouette, camera angle and screen position. Derive the first scene from the reference, then reinterpret the same shape as a completely different object or setting in the next two frames. Use natural lighting appropriate to each location and crisp visual alignment so the panels suggest seamless cinematic match cuts. No captions or dividing decorations.",
+      "images": [
+        {
+          "src": "images/1021.png",
+          "alt": "Image 1021",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "split-diopter-shot",
+      "title": "Split-Diopter Cinematic Shot",
+      "subtitle": "Plan cinématographique à double mise au point",
+      "categoryId": "cinema-photographie",
+      "prompt": "Recreate the reference as a vintage cinematic split-diopter shot. Keep a subject extremely close to the camera and another relevant subject or object far in the background, both sharply focused, while the middle distance remains softly blurred. Conceal the optical transition along a natural vertical edge. Preserve recognizable faces and the scene's identity, with analog film grain, controlled contrast and motivated lighting. Avoid artificial portrait-mode blur.",
+      "images": [
+        {
+          "src": "images/1022.png",
+          "alt": "Image 1022",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "camera-obscura-room",
+      "title": "Camera Obscura Room",
+      "subtitle": "Chambre noire à projection naturelle",
+      "categoryId": "cinema-photographie",
+      "prompt": "Imagine the reference scene outside a darkened room, projected upside down onto its opposite wall through a tiny aperture. Show the physical interior, soft sunlight entering the pinhole and an optically believable inverted color projection. Keep the original subject recognizable within the projection. Photograph the installation realistically with gentle exposure, muted shadows and subtle imperfections. No digital screen, projector or hologram.",
+      "images": [
+        {
+          "src": "images/1023.png",
+          "alt": "Image 1023",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "soap-film-portrait",
+      "title": "Soap-Film Interference Portrait",
+      "subtitle": "Portrait dans une pellicule de savon irisée",
+      "categoryId": "science-laboratoire-observation",
+      "prompt": "Reinterpret the subject as an optical image reflected and distorted across a giant, delicate soap film stretched in a circular frame. Use physically inspired thin-film interference colors, flowing rainbow bands, near-black thinning regions and tiny droplets along the edge. Keep the recognizable silhouette and facial landmarks visible through the abstract color patterns. Photograph against a dark laboratory backdrop with macro-level detail, not metallic chrome or neon paint.",
+      "images": [
+        {
+          "src": "images/1024.png",
+          "alt": "Image 1024",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "schlieren-airflow",
+      "title": "Schlieren Airflow Visualization",
+      "subtitle": "Visualisation optique des mouvements d'air",
+      "categoryId": "science-laboratoire-observation",
+      "prompt": "Reimagine the reference as an experimental schlieren photograph that makes otherwise invisible air-density gradients visible. Show delicate heat plumes rising from warm objects, curling air currents around the subject and subtle refractive bands against a neutral monochrome background. Preserve the geometry of the scene. Treat the airflow as an artistic visualization, not actual measured data. No smoke, glowing energy or invented numerical readings.",
+      "images": [
+        {
+          "src": "images/1025.png",
+          "alt": "Image 1025",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "chladni-sound-portrait",
+      "title": "Chladni Sound Pattern Portrait",
+      "subtitle": "Portrait en motifs vibratoires de Chladni",
+      "categoryId": "musique-concert-album",
+      "prompt": "Rebuild the reference as a conceptual sound-art installation using fine sand resting on several vibrating black metal plates. Arrange intricate geometric nodal patterns so their combined silhouettes evoke the subject from the reference. Show the apparatus, scattered grains and tactile laboratory lighting in a convincing studio photograph. The patterns are artistic interpretations of resonance, not a measurement of a specific audio frequency.",
+      "images": [
+        {
+          "src": "images/1026.png",
+          "alt": "Image 1026",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "shadow-assemblage",
+      "title": "Unexpected Shadow Assemblage",
+      "subtitle": "Sculpture d'objets formant un portrait en ombre",
+      "categoryId": "art-illustration",
+      "prompt": "Create a photorealistic gallery installation in which a seemingly random arrangement of everyday objects casts one perfectly recognizable shadow of the main subject onto a white wall. Choose objects related to the reference. Show the physical assemblage, a single directional light and the complete shadow in the same shot, with believable occlusion and perspective. The subject must exist only as a cast shadow, not as a painted silhouette.",
+      "images": [
+        {
+          "src": "images/1027.png",
+          "alt": "Image 1027",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "reverse-glass-painting",
+      "title": "Reverse Glass Painting",
+      "subtitle": "Peinture inversée sous verre",
+      "categoryId": "art-illustration",
+      "prompt": "Repaint the reference on the reverse side of a clear glass panel using opaque hand-painted pigments. Render the subject with crisp foreground details, decorative flat colors and deliberately layered brushwork visible through the glass. Show subtle edge reflections, tiny bubbles and a simple wooden frame, with a soft gallery backdrop. Preserve the original subject's likeness and proportions. Avoid stained-glass lead lines and digital gloss.",
+      "images": [
+        {
+          "src": "images/1028.png",
+          "alt": "Image 1028",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "sgraffito-ceramic-portrait",
+      "title": "Sgraffito Ceramic Portrait",
+      "subtitle": "Portrait gravé dans une céramique engobée",
+      "categoryId": "artisanat-diy-imprimables",
+      "prompt": "Translate the reference into a handmade ceramic slab covered with dark slip and scratched back to reveal pale clay underneath. Build facial features, clothing and scenery entirely through fine incised marks and broad scraped shapes. Show the clay's rough texture, shallow grooves, uneven handmade edges and a few kiln imperfections. Photograph it as a real ceramic artwork under raking light, not as an ink illustration.",
+      "images": [
+        {
+          "src": "images/1029.png",
+          "alt": "Image 1029",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "suminagashi-ink-portrait",
+      "title": "Suminagashi Ink Marbling Portrait",
+      "subtitle": "Portrait en marbrure d'encre japonaise",
+      "categoryId": "art-illustration",
+      "prompt": "Reimagine the reference as a handmade Japanese suminagashi paper marbling artwork. Form the main subject from fluid concentric black and indigo ink rings that appear to have spread across water and transferred onto absorbent paper. Use delicate distortions, airy unprinted spaces and natural paper fibers. Keep the silhouette readable without conventional outlines or photographic shading.",
+      "images": [
+        {
+          "src": "images/1030.png",
+          "alt": "Image 1030",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "hidden-fore-edge-painting",
+      "title": "Hidden Fore-Edge Book Painting",
+      "subtitle": "Peinture cachée sur la tranche d'un livre",
+      "categoryId": "artisanat-diy-imprimables",
+      "prompt": "Transform the reference into a traditional concealed fore-edge painting on an antique hardcover book. Show the book gently fanned open so the painted scene emerges across the angled page edges; beside it, include a closed view of the same book where the painting disappears into a gilded edge. Render delicate miniature brushwork, individual paper sheets and authentic age marks. Do not place the artwork on the front cover.",
+      "images": [
+        {
+          "src": "images/1031.png",
+          "alt": "Image 1031",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "ice-window-frost-portrait",
+      "title": "Ice Crystal Window Portrait",
+      "subtitle": "Portrait en cristaux de givre sur une vitre",
+      "categoryId": "nature-faune-ecosystemes",
+      "prompt": "Recreate the subject entirely through branching frost crystals growing on a cold windowpane. Let variations in crystal density reveal the recognizable outline and important details without painting the glass. Use pale winter daylight, translucent ice, tiny fernlike structures and a softly defocused outdoor background. Keep the scene physically believable and quiet, with no magical glow or snow piled on the surface.",
+      "images": [
+        {
+          "src": "images/1032.png",
+          "alt": "Image 1032",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "forest-decay-time-slice",
+      "title": "Forest Decay Time Slice",
+      "subtitle": "Cycle de décomposition en forêt",
+      "categoryId": "nature-faune-ecosystemes",
+      "prompt": "Reinterpret a recognizable natural object from the reference as a four-stage woodland decomposition study shown across one continuous forest-floor panorama. Progress from fresh organic material to weathering, fungal colonization and dark humus, with insects and moisture appropriate to the scene. Maintain the same camera viewpoint and soft natural light. Make this an illustrative ecological sequence, not an exact measured timeline.",
+      "images": [
+        {
+          "src": "images/1033.png",
+          "alt": "Image 1033",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "starling-murmuration-portrait",
+      "title": "Starling Murmuration Portrait",
+      "subtitle": "Portrait dessiné par une nuée d'oiseaux",
+      "categoryId": "nature-faune-ecosystemes",
+      "prompt": "Transform the silhouette of the reference subject into a vast airborne murmuration of tiny individual starlings at dusk. Use organic flock dynamics, varying bird density and a few loose trailing groups to suggest a recognizable profile without hard artificial edges. Include a quiet horizon and realistic atmospheric depth. The result should look like an extraordinary nature photograph rather than a solid bird-shaped sculpture.",
+      "images": [
+        {
+          "src": "images/1034.png",
+          "alt": "Image 1034",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "abandoned-aquarium-dry-tank",
+      "title": "Aquarium After the Water Is Gone",
+      "subtitle": "Aquarium abandonné après la disparition de l'eau",
+      "categoryId": "horreur-etrange",
+      "prompt": "Reimagine the reference as an unsettling public aquarium decades after its tanks have been drained. Keep recognizable spatial features and objects, now seen through vast empty glass chambers, mineral tide marks, collapsed decorative coral and dim maintenance lighting. Place one subtle impossible detail in the dry exhibit. No monsters or gore; use quiet scale, realistic dust and lonely reflections to build dread.",
+      "images": [
+        {
+          "src": "images/1035.png",
+          "alt": "Image 1035",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "impossible-door-peeled-reality",
+      "title": "Doorway to an Earlier Moment",
+      "subtitle": "Porte donnant sur un instant antérieur",
+      "categoryId": "conceptuel-mondes-transformations",
+      "prompt": "Keep the reference scene realistic, but open one ordinary doorway onto the exact same room at an earlier moment. Align architecture, furniture and lighting direction across the threshold while changing only a few meaningful objects and the subject's earlier pose. Make the temporal contradiction instantly readable without glowing portals, text or fantasy effects. Use natural perspective and seamless photographic compositing.",
+      "images": [
+        {
+          "src": "images/1036.png",
+          "alt": "Image 1036",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "architectural-negative-space-house",
+      "title": "Negative-Space House",
+      "subtitle": "Maison sculptée dans un volume plein",
+      "categoryId": "architecture-immobilier-lieux",
+      "prompt": "Reimagine the reference as a full architectural model carved out of a single solid block of material. Reveal rooms, staircases and courtyards as empty negative spaces rather than assembled walls. Derive the layout and signature shapes from the original subject. Show realistic material thickness, precise cut surfaces, subtle daylight and a simple studio base. Make the structure spatially coherent and clearly different from an exploded diagram.",
+      "images": [
+        {
+          "src": "images/1037.png",
+          "alt": "Image 1037",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-deduction-grid",
+      "title": "Tabletop Deduction Mystery Kit",
+      "subtitle": "Jeu de déduction et grille logique",
+      "categoryId": "jeux-de-table-jdr-cartes",
+      "prompt": "Create a fictional physical deduction game inspired by the reference. Lay out a compact set of suspect, place and object cards, a printed logic grid, movable markers and three short clue cards on a tabletop. Use a consistent graphic identity and recognizable visual motifs from the source. Keep all clues fictional, concise and legible; present a plausible game-in-progress rather than claiming the puzzle has a verified solution.",
+      "images": [
+        {
+          "src": "images/1038.png",
+          "alt": "Image 1038",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-dice-tower",
+      "title": "Subject-Shaped Dice Tower",
+      "subtitle": "Tour à dés inspirée du sujet",
+      "categoryId": "jeux-de-table-jdr-cartes",
+      "prompt": "Transform the reference subject into a functional-looking tabletop dice tower with a visible entry opening, staggered internal ramps revealed by a removable side panel and a matching dice-catching tray. Preserve the subject's distinctive silhouette as the exterior design. Use hand-painted resin or wood, tactile gaming dice and warm tabletop photography. Show a believable physical collectible, not a generic fantasy castle.",
+      "images": [
+        {
+          "src": "images/1039.png",
+          "alt": "Image 1039",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "obra-dinn-investigation",
+      "title": "Return of the Obra Dinn",
+      "subtitle": "Enquête monochrome façon Return of the Obra Dinn",
+      "categoryId": "jeu-video-jeux-precis",
+      "prompt": "Reimagine the reference as a first-person investigation scene inspired by Return of the Obra Dinn. Convert every surface and character into sharply dithered one-bit graphics using black and a single pale monochrome tone. Freeze the subjects mid-action like a recovered memory, preserve their silhouettes and key visual clues, and use austere composition and stark light. No modern grayscale gradients, colorful textures or fabricated game logos.",
+      "images": [
+        {
+          "src": "images/1040.png",
+          "alt": "Image 1040",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "golden-idol-investigation",
+      "title": "The Case of the Golden Idol",
+      "subtitle": "Scène d'enquête façon The Case of the Golden Idol",
+      "categoryId": "jeu-video-jeux-precis",
+      "prompt": "Transform the reference into a stylized point-and-click mystery tableau inspired by The Case of the Golden Idol. Use deliberately angular faces, eccentric expressions, hand-drawn pixel-like textures, earthy colors and a theatrical arrangement of objects. Make three intriguing visual clues stand out naturally and reserve a small unobtrusive area for a fictional deduction interface. Keep the identities recognizable and do not supply an actual solution.",
+      "images": [
+        {
+          "src": "images/1041.png",
+          "alt": "Image 1041",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "okami-ink-world",
+      "title": "Okami Ink World",
+      "subtitle": "Univers peint à l'encre façon Ōkami",
+      "categoryId": "jeu-video-jeux-precis",
+      "prompt": "Reimagine the reference as a stylized adventure-game scene inspired by Okami. Render the characters and environment with bold variable-width sumi-e brush strokes, parchment texture, flowing cloud motifs, vivid vermilion accents and expressive watercolor-like washes. Let one sweeping ink stroke become part of the landscape while keeping the original subject recognizable. Avoid photorealism and modern glossy rendering.",
+      "images": [
+        {
+          "src": "images/1042.png",
+          "alt": "Image 1042",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "disco-elysium-inner-voices",
+      "title": "Disco Elysium Inner Voices",
+      "subtitle": "Portrait psychologique façon Disco Elysium",
+      "categoryId": "jeu-video-jeux-precis",
+      "prompt": "Turn the reference into a painterly narrative RPG portrait inspired by Disco Elysium. Use rough expressive brushwork, subdued urban colors, fractured shapes and richly textured shadows. Surround the recognizable central subject with three abstract symbolic portraits representing conflicting fictional inner voices. Use minimal dialogue labels only if necessary; convey psychological tension through color and composition rather than diagnostic claims.",
+      "images": [
+        {
+          "src": "images/1043.png",
+          "alt": "Image 1043",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "death-stranding-cargo-journey",
+      "title": "Death Stranding Cargo Journey",
+      "subtitle": "Expédition de livraison façon Death Stranding",
+      "categoryId": "jeu-video-jeux-precis",
+      "prompt": "Reimagine the subject as a solitary courier in a vast desolate landscape inspired by Death Stranding. Build a visually distinctive stack of secured cargo on their back, a weathered utility outfit and a distant route across mossy rock formations and shallow rivers. Preserve the person's likeness. Use natural overcast light, monumental environmental scale and restrained science-fiction details. No invented branding or oversized HUD.",
+      "images": [
+        {
+          "src": "images/1044.png",
+          "alt": "Image 1044",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "narrative-absence-consequences",
+      "title": "The Character Who Is Missing",
+      "subtitle": "Les conséquences d'un personnage absent",
+      "categoryId": "jeu-video-narration-choix-fins",
+      "prompt": "Create a narrative-game comparison using two nearly identical cinematic panels based on the reference. In the first, a key character is present; in the second, show the same location after a fictional choice has removed them from the story. Communicate their absence through an empty chair, changed body language and one meaningful missing object, not explicit explanatory text. Maintain precise visual continuity and a subtle emotional contrast.",
+      "images": [
+        {
+          "src": "images/1045.png",
+          "alt": "Image 1045",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "network-rack-as-city",
+      "title": "Network Rack as a Living City",
+      "subtitle": "Baie informatique transformée en ville vivante",
+      "categoryId": "science-fiction-tech",
+      "prompt": "Transform the reference into a surreal working miniature city built within a realistic server rack. Turn patch panels into apartment blocks, neatly routed Ethernet cables into elevated transit lines, cooling fans into ventilation towers and status LEDs into tiny streetlights. Integrate the subject as a recognizable motif without losing the believable hardware layout. Use macro photography, restrained colored light and accurate-looking connectors.",
+      "images": [
+        {
+          "src": "images/1046.png",
+          "alt": "Image 1046",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "animated-anime-smear-frame",
+      "title": "Hand-Drawn Animation Smear Frame",
+      "subtitle": "Image intermédiaire déformée d'animation",
+      "categoryId": "animation-bd",
+      "prompt": "Reinterpret the reference as a single deliberately exaggerated smear frame from a hand-drawn animated sequence. Stretch the subject's features and limbs along one clear motion direction, multiply selected contours and create broad flowing shape trails while preserving recognizable colors and identifying details. Use flat cel shading and an uncluttered background. The result should look like a purposeful transitional animation drawing, not random glitching or motion blur.",
+      "images": [
+        {
+          "src": "images/1047.png",
+          "alt": "Image 1047",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "impossible-scale-forced-perspective",
+      "title": "Practical Forced-Perspective Illusion",
+      "subtitle": "Illusion de perspective forcée photographique",
+      "categoryId": "cinema-photographie",
+      "prompt": "Restage the reference as a playful practical forced-perspective photograph. Make one ordinary foreground object appear enormous or make the subject appear to interact with a distant landmark by carefully aligning their positions along the camera's line of sight. Keep shadows, depth cues and camera optics believable so the illusion could have been achieved physically. Do not use miniature toy rendering, collage borders or impossible geometry.",
+      "images": [
+        {
+          "src": "images/1048.png",
+          "alt": "Image 1048",
+          "label": "ChatGPT 2026"
+        }
+      ]
+    },
+    {
+      "id": "ink-on-water-dissolving-portrait",
+      "title": "Dissolving Ink-in-Water Portrait",
+      "subtitle": "Portrait éphémère d'encre dans l'eau",
+      "categoryId": "art-illustration",
+      "prompt": "Recreate the reference subject as a fleeting recognizable shape made from colored ink dispersing in a clear water tank. Build facial or object details through delicate tendrils, soft billowing clouds and transparent overlapping pigments. Use backlit macro photography with a neutral backdrop, emphasizing fluid motion and gravity. The subject should emerge entirely from the liquid pigment without a solid physical body.",
+      "images": [
+        {
+          "src": "images/1049.png",
+          "alt": "Image 1049",
+          "label": "ChatGPT 2026"
+        }
+      ]
     }
   ]
 }
